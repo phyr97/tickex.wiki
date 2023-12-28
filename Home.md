@@ -19,3 +19,6 @@ Erläuterungen dazu, welche Daten auf der Blockchain und welche in der PostgreSQ
 
 ### [5. Entitäten und Datentypen](Enitäten-und-Datentypen)
 Details zu den Datenstrukturen, die in den Ecto-Migrationen für PostgreSQL und in den Solidity Smart Contracts verwendet werden.
+
+### [6. Technologie Begründung](Technologie-Begründung)
+Eine Erklärung, warum für das Tickex-Projekt spezifische Technologien wie Polygon und Elixir gewählt wurden.
