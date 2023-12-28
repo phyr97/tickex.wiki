@@ -8,7 +8,7 @@
 - [Smart Contract Übersicht](Smart-Contract-Übersicht)
 - [Aufteilung der Daten](Aufteilung-der-Daten)
 - [Entitäten und Datentypen](Enitäten-und-Datentypen)
-- [Technologie Begründung(Technologie-Begründung)
+- [Technologie Begründung](Technologie-Begründung)
 
 ### Weitere Ressourcen
 - [GitHub Repository](https://github.com/makl9797/tickex)
