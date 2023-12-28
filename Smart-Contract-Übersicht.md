@@ -23,3 +23,14 @@
 6. **Zusätzliche Hilfsfunktionen**
    - `getEventDetails(uint256 eventId)`: Gibt Details eines bestimmten Events zurück.
    - `getTicketDetails(uint256 ticketId)`: Gibt Details eines bestimmten Tickets zurück.
+
+### Ergänzende Überlegungen
+
+- **Validierungen**: Einsatz von `require`-Statements in Funktionen zur Überprüfung von Bedingungen wie ausreichendem Guthaben, Event-Existenz und Ticketverfügbarkeit.
+- **Event-Emitters**: Verwendung von Solidity Events, um die Erstellung von Events und den Ticketkauf auf der Blockchain nachvollziehbar zu machen.
+- **Upgradebarkeit**: Überlegungen zur Möglichkeit, den Smart Contract in der Zukunft zu aktualisieren, ohne die bestehenden Daten zu verlieren.
+
+### Smart Contract Deployment und Interaktion
+
+- **Deployment**: Deployment des Smart Contracts auf die Ethereum-Blockchain.
+- **Frontend-Integration**: Integration des Smart Contracts in Ihre Web-App, um Benutzerinteraktionen wie Event-Erstellung, Ticketkauf und -validierung zu ermöglichen.
