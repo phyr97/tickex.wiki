@@ -5,7 +5,7 @@ Dieses Wiki dient als zentrale Informationsquelle für das Tickex-Projekt, ein B
 
 ## Inhaltsverzeichnis
 
-### [1. Tool Übersicht](#tool-übersicht)
+### [1. Tool Übersicht](Tool-Übersicht)
 Eine detaillierte Übersicht der für das Tickex-Projekt verwendeten Tools und Technologien.
 
 ### [2. Anforderungsliste](#anforderungsliste)
