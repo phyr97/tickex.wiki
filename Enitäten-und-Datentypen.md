@@ -23,11 +23,12 @@
 #### Benutzer-Tabelle (Optional)
 | Attribut            | Ecto-Datentyp      | Primärschlüssel | Fremdschlüssel |
 |---------------------|--------------------|-----------------|----------------|
-| wallet_address      | :string            | Ja              | Nein           |
+| id                  | :uuid              | Ja              | Nein           |
+| wallet_address      | :string            | Nein            | Nein           |
 | name                | :string            | Nein            | Nein           |
 | email               | :string            | Nein            | Nein           |
 | registration_date   | :naive_datetime    | Nein            | Nein           |
-| preferences_settings| :text              | Nein            | Nein           |
+| nonce               | :string            | Nein            | Nein           |
 
 ### Solidity-Datentypen für Smart Contracts
 
